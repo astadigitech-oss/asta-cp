@@ -27,12 +27,16 @@ class Index extends Component
             'message'    => 'nullable|string|max:5000',
         ]);
 
+        $fullName = trim(implode(' ', array_filter([
+            $this->first_name,
+            $this->last_name,
+        ], static fn ($part) => trim((string) $part) !== '')));
+
         Mail::create([
-            'first_name' => $this->first_name,
-            'last_name'  => $this->last_name,
-            'phone'      => $this->phone,
-            'email'      => $this->email,
-            'message'    => $this->message,
+            'full_name' => $fullName !== '' ? $fullName : 'Guest',
+            'phone'     => $this->phone,
+            'email'     => $this->email,
+            'message'   => $this->message,
         ]);
 
         // reset input

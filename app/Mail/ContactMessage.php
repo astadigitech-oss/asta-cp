@@ -21,7 +21,7 @@ class ContactMessage extends Mailable implements ShouldQueue
     public function envelope(): Envelope
     {
         return new Envelope(
-            subject: 'Pesan kontak baru dari ' . $this->contact->first_name,
+            subject: 'Pesan kontak baru dari ' . $this->contact->full_name,
             replyTo: [$this->contact->email],
         );
     }

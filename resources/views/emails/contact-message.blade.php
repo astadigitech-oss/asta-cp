@@ -8,7 +8,8 @@
 <body style="font-family: Arial, sans-serif; color: #17324d; line-height: 1.6;">
     <h2>Pesan kontak baru dari website</h2>
 
-    <p><strong>Nama:</strong> {{ $contact->first_name }} {{ $contact->last_name }}</p>
+    <p><strong>Nama:</strong> {{ $contact->full_name }}</p>
+    <p><strong>Organisasi:</strong> {{ $contact->organization ?: '-' }}</p>
     <p><strong>Email:</strong> {{ $contact->email }}</p>
     <p><strong>Telepon:</strong> {{ $contact->phone ?: '-' }}</p>
 

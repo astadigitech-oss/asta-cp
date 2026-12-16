@@ -14,7 +14,7 @@ class ContactTest extends TestCase
     {
         $payload = [
             'name' => 'Budi Santoso',
-            'org' => 'Asta Corp',
+            'organization' => 'Asta Corp',
             'email' => 'budi@example.com',
             'phone' => '08123456789',
             'message' => 'Saya ingin berkonsultasi mengenai pembuatan web.',
@@ -24,7 +24,8 @@ class ContactTest extends TestCase
 
         $response->assertStatus(201);
         $this->assertDatabaseHas('mails', [
-            'first_name' => 'Budi Santoso',
+            'full_name' => 'Budi Santoso',
+            'organization' => 'Asta Corp',
             'email' => 'budi@example.com',
             'phone' => '08123456789',
             'status' => 'not_answered',

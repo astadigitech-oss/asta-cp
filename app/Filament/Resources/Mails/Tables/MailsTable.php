@@ -19,12 +19,13 @@ class MailsTable
     {
         return $table
             ->columns([
-                TextColumn::make('first_name')
-                    ->label('First Name')
+                TextColumn::make('full_name')
+                    ->label('Full Name')
                     ->searchable(),
-                TextColumn::make('last_name')
-                    ->label('Last Name')
-                    ->searchable(),
+                TextColumn::make('organization')
+                    ->label('Company / Organization')
+                    ->searchable()
+                    ->toggleable(),
                 TextColumn::make('phone')
                     ->label('Phone')
                     ->searchable(),

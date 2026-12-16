@@ -11,8 +11,8 @@ class Mail extends Model
     use SoftDeletes, HasUuids;
 
     protected $fillable = [
-        'first_name',
-        'last_name',
+        'full_name',
+        'organization',
         'phone',
         'email',
         'message',

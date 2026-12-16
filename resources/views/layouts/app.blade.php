@@ -723,6 +723,12 @@
     @viteReactRefresh
     @vite(['resources/css/app.css', 'resources/js/main.tsx'])
     <noscript><link rel="stylesheet" href="{{ Vite::asset('resources/css/app.css') }}"></noscript>
+    <script>
+        function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");
+        o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,
+        o.onload=function(){window.trackingFunctions.onLoad({appId:"6b1f6aeb2c5e8d0018c75a30"})},
+        document.head.appendChild(o)}initApollo();
+    </script>
 </head>
 <body class="bg-background text-foreground antialiased">
     <div id="react-app">
