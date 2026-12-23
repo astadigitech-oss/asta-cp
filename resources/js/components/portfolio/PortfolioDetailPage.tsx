@@ -477,7 +477,7 @@ export function PortfolioDetailPage() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center justify-center gap-1.5 text-xs text-white/80 hover:text-white py-1.5 transition-colors"
                     >
-                      <span>WhatsApp (+62 815 7822 3564)</span>
+                      <span>WhatsApp (+62 812 2728 3990)</span>
                       <ExternalLink className="h-3 w-3" />
                     </a>
                   </div>
@@ -590,7 +590,7 @@ export function PortfolioDetailPage() {
                         {t("contact.info_phone")}
                       </div>
                       <a href="tel:+6281578223564" className="mt-0.5 block text-sm font-semibold text-white">
-                        +62 815 7822 3564
+                        +62 812 2728 3990
                       </a>
                     </div>
                   </li>

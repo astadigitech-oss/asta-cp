@@ -92,7 +92,7 @@ export function Contact() {
                         {t("contact.info_phone")}
                       </div>
                       <a href="tel:+6281578223564" className="mt-0.5 block text-sm font-semibold text-white">
-                        +62 815 7822 3564
+                        +62 812 2728 3990
                       </a>
                     </div>
                   </li>
