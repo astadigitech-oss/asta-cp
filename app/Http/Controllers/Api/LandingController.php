@@ -452,9 +452,10 @@ class LandingController extends Controller
     public function submitContact(Request $request)
     {
         $validated = $request->validate([
+            'full_name' => 'nullable|string|max:255',
+            'name' => 'nullable|string|max:255',
             'first_name' => 'nullable|string|max:255',
             'last_name' => 'nullable|string|max:255',
-            'name' => 'nullable|string|max:255', // Accept combined name fallback
             'organization' => 'nullable|string|max:255',
             'email' => 'required|email|max:255',
             'phone' => 'nullable|string|max:50',
@@ -495,20 +496,25 @@ class LandingController extends Controller
             ], 201);
         }
 
-        $firstName = $validated['first_name'] ?? $validated['name'] ?? 'Guest';
-        $lastName = !empty($validated['last_name']) ? $validated['last_name'] : null;
-
-        $message = $validated['message'];
-        if (!empty($validated['organization'])) {
-            $message = "Organisasi: {$validated['organization']}\n\n{$message}";
+        $fullName = trim((string) ($validated['full_name'] ?? $validated['name'] ?? ''));
+        if ($fullName === '') {
+            $fullName = trim(implode(' ', array_filter([
+                $validated['first_name'] ?? null,
+                $validated['last_name'] ?? null,
+            ], static fn ($part) => trim((string) $part) !== '')));
+        }
+        if ($fullName === '') {
+            $fullName = 'Guest';
         }
 
+        $organization = !empty($validated['organization']) ? trim((string) $validated['organization']) : null;
+
         $mail = Mail::create([
-            'first_name' => $firstName,
-            'last_name' => $lastName,
+            'full_name' => $fullName,
+            'organization' => $organization,
             'email' => $validated['email'],
             'phone' => !empty($validated['phone']) ? $validated['phone'] : null,
-            'message' => $message,
+            'message' => $validated['message'],
             'status' => 'not_answered',
         ]);
 

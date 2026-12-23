@@ -103,7 +103,7 @@ export function Footer() {
                   <span className="grid h-6 w-6 shrink-0 place-items-center rounded-md bg-white/10 text-accent transition-colors group-hover:bg-accent group-hover:text-primary">
                     <Phone className="h-3 w-3" />
                   </span>
-                  <span className="font-medium tracking-wide">+62 815 7822 3564</span>
+                  <span className="font-medium tracking-wide">+62 812 2728 3990</span>
                 </a>
                 <a
                   href="mailto:cs@astadigitalagency.com"

@@ -723,6 +723,12 @@
     @viteReactRefresh
     @vite(['resources/css/app.css', 'resources/js/main.tsx'])
     <noscript><link rel="stylesheet" href="{{ Vite::asset('resources/css/app.css') }}"></noscript>
+    <script>
+        function initApollo(){var n=Math.random().toString(36).substring(7),o=document.createElement("script");
+        o.src="https://assets.apollo.io/micro/website-tracker/tracker.iife.js?nocache="+n,o.async=!0,o.defer=!0,
+        o.onload=function(){window.trackingFunctions.onLoad({appId:"6b1f6aeb2c5e8d0018c75a30"})},
+        document.head.appendChild(o)}initApollo();
+    </script>
 </head>
 <body class="bg-background text-foreground antialiased">
     <div id="react-app">
@@ -1108,7 +1114,7 @@
                            target="_blank"
                            rel="noopener"
                            class="inline-flex items-center gap-2 rounded-full border border-emerald-600 text-emerald-700 dark:text-emerald-400 bg-white dark:bg-gray-900 px-6 py-3 text-sm font-semibold hover:bg-emerald-50 dark:hover:bg-gray-800 transition-colors">
-                            WhatsApp (+62 815 7822 3564)
+                            WhatsApp (+62 812 2728 3990)
                         </a>
                     </div>
                 </section>
@@ -1189,7 +1195,7 @@
                            target="_blank"
                            rel="noopener"
                            class="inline-flex items-center gap-2 rounded-full border border-emerald-600 text-emerald-700 dark:text-emerald-400 bg-white dark:bg-gray-900 px-6 py-3 text-sm font-semibold hover:bg-emerald-50 dark:hover:bg-gray-800 transition-colors">
-                            WhatsApp (+62 815 7822 3564)
+                            WhatsApp (+62 812 2728 3990)
                         </a>
                     </div>
                 </section>
@@ -1692,7 +1698,7 @@
                                 <span class="block text-xs font-semibold uppercase tracking-wider text-gray-500">
                                     {{ $currentLocale === 'en' ? 'Direct Phone / WhatsApp' : 'Telepon / WhatsApp' }}
                                 </span>
-                                <a href="tel:+6281578223564" class="font-semibold text-blue-600 hover:underline dark:text-blue-400">+62 815 7822 3564</a>
+                                <a href="tel:+6281578223564" class="font-semibold text-blue-600 hover:underline dark:text-blue-400">+62 812 2728 3990</a>
                                 <span class="block text-xs text-gray-500">{{ $currentLocale === 'en' ? 'Mon-Fri: 08:00 - 17:00 WIB' : 'Senin - Jumat: 08:00 - 17:00 WIB' }}</span>
                             </div>
                             <div>
@@ -2234,7 +2240,7 @@
                                 </div>
                                 <div>
                                     <span class="block text-xs font-semibold uppercase tracking-wide text-gray-500">{{ transKey($transDict, 'contact.info_phone') }}</span>
-                                    <a class="mt-1 block text-blue-700 underline dark:text-blue-300" href="tel:+6281578223564">+62 815 7822 3564</a>
+                                    <a class="mt-1 block text-blue-700 underline dark:text-blue-300" href="tel:+6281578223564">+62 812 2728 3990</a>
                                     <!--email_off-->
                                     <a class="mt-1 block text-blue-700 underline dark:text-blue-300" href="mailto:cs@astadigitalagency.com">cs@astadigitalagency.com</a>
                                     <!--email_on-->
@@ -2308,7 +2314,7 @@
                             <!--email_off-->
                             <p class="text-xs">Email: <a href="mailto:cs@astadigitalagency.com" class="inline-flex items-center min-h-[44px] py-1 text-blue-600 hover:underline">cs@astadigitalagency.com</a></p>
                             <!--email_on-->
-                            <p class="text-xs">{{ transKey($transDict, 'contact.info_phone', 'Telepon') }}: <a href="tel:+6281578223564" class="inline-flex items-center min-h-[44px] py-1 text-blue-600 hover:underline">+62 815 7822 3564</a></p>
+                            <p class="text-xs">{{ transKey($transDict, 'contact.info_phone', 'Telepon') }}: <a href="tel:+6281578223564" class="inline-flex items-center min-h-[44px] py-1 text-blue-600 hover:underline">+62 812 2728 3990</a></p>
                         </div>
                         <div class="space-y-2">
                             <span class="font-bold text-gray-900 dark:text-white uppercase text-xs tracking-wider">{{ transKey($transDict, 'footer.hours_title', 'Jam Kerja') }}</span>

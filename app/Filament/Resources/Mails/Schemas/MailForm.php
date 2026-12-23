@@ -23,12 +23,12 @@ class MailForm
                     ->schema([
                         Grid::make(2)
                             ->schema([
-                                TextInput::make('first_name')
-                                    ->label('First Name')
+                                TextInput::make('full_name')
+                                    ->label('Full Name')
                                     ->required()
                                     ->disabled(),
-                                TextInput::make('last_name')
-                                    ->label('Last Name')
+                                TextInput::make('organization')
+                                    ->label('Company / Organization')
                                     ->disabled(),
                                 TextInput::make('email')
                                     ->email()
